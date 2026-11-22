@@ -4,6 +4,8 @@ An agent skill for tracking tasks in a plain `TASKS.md` file: adding and triagin
 
 **By [Vibhav Thoota](https://github.com/Shourya-Thoota) / [Pansophy LLC](https://github.com/Shourya-Thoota).**
 
+[X](https://x.com/vibhavgpt) · [Instagram](https://www.instagram.com/vibhavgpt.ai) · [Threads](https://www.threads.com/@vibhavgpt.ai) · [Bluesky](https://bsky.app/profile/vibhavgpt.bsky.social) · [Facebook](https://facebook.com/vibhavgpt) · [YouTube](https://youtube.com/@vibhavthoota) · [Reddit](https://www.reddit.com/u/VibhavGPT/s/jzbdYuNPoV)
+
 ## What it does
 
 - **Task operations.** Add, edit, complete, and summarize tasks in a structured `TASKS.md` (Active / Waiting On / Someday / Done) with a stable entry format, known deadlines, overdue items, and waiting durations computed only from recorded dates.

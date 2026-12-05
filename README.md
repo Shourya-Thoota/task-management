@@ -2,7 +2,7 @@
 
 An agent skill for tracking tasks in a plain `TASKS.md` file: adding and triaging work, first-run setup, syncing with approved sources like GitHub and email, and decoding workplace shorthand, nicknames, and project names.
 
-**By [Vibhav Thoota](https://github.com/Shourya-Thoota) / [Pansophy LLC](https://github.com/Shourya-Thoota).**
+**By [Vibhav Thoota](https://github.com/Shourya-Thoota).**
 
 [X](https://x.com/vibhavgpt) · [Instagram](https://www.instagram.com/vibhavgpt.ai) · [Threads](https://www.threads.com/@vibhavgpt.ai) · [Bluesky](https://bsky.app/profile/vibhavgpt.bsky.social) · [Facebook](https://facebook.com/vibhavgpt) · [YouTube](https://youtube.com/@vibhavthoota) · [Reddit](https://www.reddit.com/u/VibhavGPT/s/jzbdYuNPoV)
 
@@ -39,4 +39,4 @@ Works with any agent that supports the Agent Skills format (Claude Code, Perplex
 
 ## License
 
-[MIT](LICENSE) — Copyright (c) 2026 Pansophy LLC.
+[MIT](LICENSE).
